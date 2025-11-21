@@ -1,0 +1,6 @@
+// DOCSTRING START
+public int max(int x, int y) {
+    return x > y ? x : y;
+}
+// DOCSTRING END
+

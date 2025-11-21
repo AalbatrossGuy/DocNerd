@@ -1,0 +1,6 @@
+// DOCSTRING START
+int square(int n) {
+    return n * n;
+}
+// DOCSTRING END
+

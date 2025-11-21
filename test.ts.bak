@@ -1,0 +1,6 @@
+// DOCSTRING START
+function greet(name: string): string {
+    return `Hello, ${name}`;
+}
+// DOCSTRING END
+

@@ -1,0 +1,6 @@
+// DOCSTRING START
+function multiply(a, b) {
+    return a * b;
+}
+// DOCSTRING END
+

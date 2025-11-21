@@ -1,0 +1,5 @@
+# DOCSTRING START
+def func(a: int, b: int) -> int:
+    c: int = a + b
+    return c
+# DOCSTRING END
